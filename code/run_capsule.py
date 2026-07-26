@@ -454,7 +454,7 @@ if __name__ == "__main__":
             study,
             levels_to_group_by=levels,
             with_sigmoid_fit=False,
-            show_average_by_bin=True,
+            show_average_by_bin=False,
             orientation="horizontal",
             figsize=FIGSIZE
         )
